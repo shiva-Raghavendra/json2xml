@@ -1,0 +1,9 @@
+{
+  "person": {
+    "name": "raghav",
+    "age": 20,
+    "skills": ["Java","Javascript","Maven", null],
+    "details": { "city": "Chennai <test>", "graduated": true },
+    "Company": "Securin"
+  }
+}

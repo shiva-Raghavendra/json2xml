@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<object>
+  <object name="person">
+    <string name="name">raghav</string>
+    <number name="age">20</number>
+    <array name="skills">
+      <string>Java</string>
+      <string>Javascript</string>
+      <string>Maven</string>
+      <null/>
+    </array>
+    <object name="details">
+      <string name="city">Chennai &lt;test&gt;</string>
+      <boolean name="graduated">true</boolean>
+    </object>
+    <string name="Company">Securin</string>
+  </object>
+</object>
